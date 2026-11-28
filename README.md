@@ -19,4 +19,4 @@ Software engineer in Ho Chi Minh City. I build and operate production software: 
 
 ## Open to work
 
-Full Stack / Backend (.NET) / DevOps roles — available from mid-November 2026.
+Full Stack / Backend (.NET) / DevOps roles — available immediately.
