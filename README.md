@@ -19,4 +19,4 @@ AI graduate with 1.5 years of experience building Python automation that combine
 
 ## Open to work
 
-AI / LLM automation roles — available immediately.
+AI / LLM automation roles.
